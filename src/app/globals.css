@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  /* VEXORA powder-blue brand scale (powder blue core: #B0E0E6) */
+  --color-powder-100: #e6f4f7;
+  --color-powder-200: #cdeaf0;
+  --color-powder-300: #b0e0e6;
+  --color-powder-400: #8ccfd9;
+  --color-powder-500: #63b7c4;
+  --color-powder-600: #4396a3;
+  --color-powder-700: #326f79;
+}
+
+html, body {
+  background: #05090f;
+  color: #f3f4f6;
+}
+
+::selection {
+  background: rgba(176, 224, 230, 0.35);
+}
+
+/* scrolling ticker */
+@keyframes ticker-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-track {
+  animation: ticker-scroll 55s linear infinite;
+}
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+/* thin scrollbars */
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 8px; }
+*::-webkit-scrollbar-thumb:hover { background: rgba(176, 224, 230, 0.35); }
+
+select optgroup {
+  background: #0a1424;
+  color: #b0e0e6;
+}
+select option {
+  background: #0a1424;
+  color: #fff;
+}
